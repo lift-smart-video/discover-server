@@ -1,0 +1,12 @@
+server:
+  port: 10081
+
+apiServer:
+  #configFilePath: /mnt/c/Softwares/workspace/lift/lab-discovery/src/main/config/sensoraas-api.ini
+  configFilePath: /home/jbh/etc/sensoraas-api.ini
+  name: admin
+  authority: LIFT123
+  role: 1
+
+## Default Agent Configuration - will be loaded whenever Discovery Service starts up
+discovery:

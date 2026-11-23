@@ -1,0 +1,665 @@
+{
+  "deviceAddress": "http://192.168.73.12:80/onvif/device_service",
+  "ipAddress": "192.168.73.12",
+  "macAddress": "00:02:d1:1c:a2:3d",
+  "hostMACAddress": null,
+  "deviceInformationResponse": {
+    "manufacturer": "VIVOTEK",
+    "model": "FD8136",
+    "firmwareVersion": "FD8136-VVTK-0301",
+    "serialNumber": "0002D11CA23D",
+    "hardwareId": "Mozart"
+  },
+  "systemDateAndTimeResponse": {
+    "systemDateAndTime": {
+      "dateTimeType": "NTP",
+      "daylightSavings": false,
+      "timeZone": {
+        "tz": "GMT+10"
+      },
+      "localDateTime": {
+        "time": {
+          "hour": 15,
+          "minute": 42,
+          "second": 5
+        },
+        "date": {
+          "year": 2024,
+          "month": 2,
+          "day": 23
+        }
+      },
+      "extension": null,
+      "otherAttributes": {},
+      "utcdateTime": {
+        "time": {
+          "hour": 5,
+          "minute": 42,
+          "second": 5
+        },
+        "date": {
+          "year": 2024,
+          "month": 2,
+          "day": 23
+        }
+      }
+    }
+  },
+  "networkInterfacesResponse": {
+    "networkInterfaces": [
+      {
+        "token": "0",
+        "enabled": true,
+        "info": {
+          "name": "Network interface",
+          "hwAddress": "00:02:D1:1C:A2:3D",
+          "mtu": 1500
+        },
+        "link": {
+          "adminSettings": {
+            "autoNegotiation": true,
+            "speed": 100,
+            "duplex": "FULL"
+          },
+          "operSettings": {
+            "autoNegotiation": true,
+            "speed": 100,
+            "duplex": "FULL"
+          },
+          "interfaceType": 0
+        },
+        "extension": null,
+        "otherAttributes": {},
+        "ipv6": {
+          "enabled": false,
+          "config": {
+            "acceptRouterAdvert": true,
+            "dhcp": "AUTO",
+            "manual": [],
+            "linkLocal": [
+              {
+                "address": "",
+                "prefixLength": 0
+              }
+            ],
+            "fromDHCP": [],
+            "fromRA": [],
+            "extension": null,
+            "otherAttributes": {}
+          }
+        },
+        "ipv4": {
+          "enabled": true,
+          "config": {
+            "manual": [
+              {
+                "address": "192.168.73.12",
+                "prefixLength": 24
+              }
+            ],
+            "linkLocal": {
+              "address": "169.254.162.61",
+              "prefixLength": 16
+            },
+            "fromDHCP": {
+              "address": "",
+              "prefixLength": 0
+            },
+            "dhcp": false,
+            "any": [],
+            "otherAttributes": {}
+          }
+        }
+      }
+    ]
+  },
+  "capabilitiesResponse": {
+    "capabilities": {
+      "analytics": null,
+      "device": {
+        "network": {
+          "zeroConfiguration": true,
+          "dynDNS": true,
+          "extension": {
+            "any": [],
+            "dot11Configuration": false,
+            "extension": null
+          },
+          "otherAttributes": {},
+          "ipfilter": true,
+          "ipversion6": true
+        },
+        "system": {
+          "discoveryResolve": true,
+          "discoveryBye": true,
+          "remoteDiscovery": false,
+          "systemBackup": false,
+          "systemLogging": true,
+          "firmwareUpgrade": false,
+          "supportedVersions": [
+            {
+              "major": 0,
+              "minor": 2
+            },
+            {
+              "major": 2,
+              "minor": 0
+            },
+            {
+              "major": 2,
+              "minor": 1
+            },
+            {
+              "major": 2,
+              "minor": 2
+            }
+          ],
+          "extension": {
+            "any": [],
+            "httpFirmwareUpgrade": false,
+            "httpSystemBackup": false,
+            "httpSystemLogging": false,
+            "httpSupportInformation": false,
+            "extension": null
+          },
+          "otherAttributes": {}
+        },
+        "io": {
+          "inputConnectors": 1,
+          "relayOutputs": 0,
+          "extension": null,
+          "otherAttributes": {}
+        },
+        "security": {
+          "tls11": true,
+          "tls12": true,
+          "onboardKeyGeneration": true,
+          "accessPolicyConfig": false,
+          "x509Token": true,
+          "kerberosToken": false,
+          "any": [],
+          "extension": {
+            "tls10": true,
+            "extension": {
+              "dot1X": false,
+              "supportedEAPMethod": [
+                0
+              ],
+              "remoteUserHandling": false,
+              "any": []
+            }
+          },
+          "otherAttributes": {},
+          "samltoken": false,
+          "reltoken": false
+        },
+        "extension": null,
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/device_service"
+      },
+      "events": {
+        "any": [],
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/event_service",
+        "wssubscriptionPolicySupport": true,
+        "wspullPointSupport": true,
+        "wspausableSubscriptionManagerInterfaceSupport": false
+      },
+      "imaging": {
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/device_service"
+      },
+      "media": {
+        "streamingCapabilities": {
+          "rtp_TCP": true,
+          "rtp_RTSP_TCP": true,
+          "extension": null,
+          "otherAttributes": {},
+          "rtpmulticast": true
+        },
+        "any": [],
+        "extension": {
+          "profileCapabilities": {
+            "maximumNumberOfProfiles": 16,
+            "any": [],
+            "otherAttributes": {}
+          },
+          "any": [],
+          "otherAttributes": {}
+        },
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/device_service"
+      },
+      "ptz": {
+        "any": [],
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/device_service"
+      },
+      "extension": {
+        "any": [],
+        "deviceIO": {
+          "videoSources": 1,
+          "videoOutputs": 0,
+          "audioSources": 1,
+          "audioOutputs": 0,
+          "relayOutputs": 0,
+          "any": [],
+          "otherAttributes": {},
+          "xaddr": "http://192.168.73.12/onvif/deviceio_service"
+        },
+        "display": null,
+        "recording": null,
+        "search": null,
+        "replay": null,
+        "receiver": null,
+        "analyticsDevice": null,
+        "extensions": null
+      },
+      "otherAttributes": {}
+    }
+  },
+  "servicesResponse": {
+    "service": [
+      {
+        "namespace": "http://www.onvif.org/ver10/device/wsdl",
+        "capabilities": null,
+        "version": {
+          "major": 1,
+          "minor": 5
+        },
+        "any": [],
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/device_service"
+      },
+      {
+        "namespace": "http://www.onvif.org/ver10/events/wsdl",
+        "capabilities": null,
+        "version": {
+          "major": 1,
+          "minor": 5
+        },
+        "any": [],
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/event_service"
+      },
+      {
+        "namespace": "http://www.onvif.org/ver20/imaging/wsdl",
+        "capabilities": null,
+        "version": {
+          "major": 2,
+          "minor": 3
+        },
+        "any": [],
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/imaging_service"
+      },
+      {
+        "namespace": "http://www.onvif.org/ver10/media/wsdl",
+        "capabilities": null,
+        "version": {
+          "major": 1,
+          "minor": 5
+        },
+        "any": [],
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/media_service"
+      },
+      {
+        "namespace": "http://www.onvif.org/ver10/deviceIO/wsdl",
+        "capabilities": null,
+        "version": {
+          "major": 1,
+          "minor": 4
+        },
+        "any": [],
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/deviceio_service"
+      },
+      {
+        "namespace": "http://www.onvif.org/ver20/ptz/wsdl",
+        "capabilities": null,
+        "version": {
+          "major": 2,
+          "minor": 3
+        },
+        "any": [],
+        "otherAttributes": {},
+        "xaddr": "http://192.168.73.12/onvif/ptz_service"
+      }
+    ]
+  },
+  "profilesResponse": {
+    "profiles": [
+      {
+        "name": "Profile1",
+        "videoSourceConfiguration": {
+          "name": "VideoSourceConfiguration0_0",
+          "useCount": 1,
+          "token": "VideoSourceConfiguration0_0",
+          "sourceToken": "VideoSource0",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 800
+          },
+          "any": [],
+          "extension": null,
+          "viewMode": null,
+          "otherAttributes": {}
+        },
+        "audioSourceConfiguration": {
+          "name": "AudioSourceConfiguration0",
+          "useCount": 2,
+          "token": "AudioSourceConfiguration0",
+          "sourceToken": "AudioSource0",
+          "any": [],
+          "otherAttributes": {}
+        },
+        "videoEncoderConfiguration": {
+          "name": "VideoEncoderConfiguration0_0",
+          "useCount": 1,
+          "token": "VideoEncoderConfiguration0_0",
+          "encoding": "H_264",
+          "resolution": {
+            "width": 640,
+            "height": 400
+          },
+          "quality": 45.0,
+          "rateControl": {
+            "frameRateLimit": 10,
+            "encodingInterval": 1,
+            "bitrateLimit": 40000
+          },
+          "mpeg4": {
+            "govLength": 10,
+            "mpeg4Profile": "SP"
+          },
+          "h264": {
+            "govLength": 10,
+            "h264Profile": "MAIN"
+          },
+          "multicast": {
+            "address": {
+              "type": "I_PV_4",
+              "ipv4Address": "239.128.1.99",
+              "ipv6Address": "::1"
+            },
+            "port": 5560,
+            "ttl": 0,
+            "autoStart": false,
+            "any": [],
+            "otherAttributes": {}
+          },
+          "sessionTimeout": "PT30M",
+          "any": [],
+          "guaranteedFrameRate": null,
+          "otherAttributes": {}
+        },
+        "audioEncoderConfiguration": {
+          "name": "AudioEncoderConfiguration0",
+          "useCount": 2,
+          "token": "AudioEncoderConfiguration0",
+          "encoding": "G_711",
+          "bitrate": 64,
+          "sampleRate": 8,
+          "multicast": {
+            "address": {
+              "type": "I_PV_4",
+              "ipv4Address": "239.128.1.99",
+              "ipv6Address": "::1"
+            },
+            "port": 5562,
+            "ttl": 0,
+            "autoStart": false,
+            "any": [],
+            "otherAttributes": {}
+          },
+          "sessionTimeout": "P100YT30M",
+          "any": [],
+          "otherAttributes": {}
+        },
+        "videoAnalyticsConfiguration": null,
+        "metadataConfiguration": null,
+        "extension": null,
+        "token": "Profile1",
+        "fixed": false,
+        "otherAttributes": {},
+        "ptzconfiguration": {
+          "name": "eptzconfg1",
+          "useCount": 0,
+          "token": "ptzconfiguration_i0",
+          "nodeToken": "eptz_c0_s0",
+          "defaultAbsolutePantTiltPositionSpace": "http://www.onvif.org/ver10/tptz/PanTiltSpaces/PositionGenericSpace",
+          "defaultAbsoluteZoomPositionSpace": "http://www.onvif.org/ver10/tptz/ZoomSpaces/PositionGenericSpace",
+          "defaultRelativePanTiltTranslationSpace": "http://www.onvif.org/ver10/tptz/PanTiltSpaces/TranslationGenericSpace",
+          "defaultRelativeZoomTranslationSpace": "http://www.onvif.org/ver10/tptz/ZoomSpaces/TranslationGenericSpace",
+          "defaultContinuousPanTiltVelocitySpace": "http://www.onvif.org/ver10/tptz/PanTiltSpaces/VelocityGenericSpace",
+          "defaultContinuousZoomVelocitySpace": "http://www.onvif.org/ver10/tptz/ZoomSpaces/VelocityGenericSpace",
+          "defaultPTZSpeed": {
+            "panTilt": {
+              "x": 0.0,
+              "y": 0.0,
+              "space": "http://www.onvif.org/ver10/tptz/PanTiltSpaces/GenericSpeedSpace"
+            },
+            "zoom": {
+              "x": 0.0,
+              "space": "http://www.onvif.org/ver10/tptz/ZoomSpaces/ZoomGenericSpeedSpace"
+            }
+          },
+          "defaultPTZTimeout": "P999Y",
+          "panTiltLimits": {
+            "range": {
+              "uri": "http://www.onvif.org/ver10/tptz/PanTiltSpaces/PositionGenericSpace",
+              "xrange": {
+                "min": -1.0,
+                "max": 1.0
+              },
+              "yrange": {
+                "min": -1.0,
+                "max": 1.0
+              }
+            }
+          },
+          "zoomLimits": {
+            "range": {
+              "uri": "http://www.onvif.org/ver10/tptz/ZoomSpaces/PositionGenericSpace",
+              "xrange": {
+                "min": 0.0,
+                "max": 1.0
+              }
+            }
+          },
+          "extension": null,
+          "moveRamp": null,
+          "presetRamp": null,
+          "presetTourRamp": null,
+          "otherAttributes": {}
+        }
+      },
+      {
+        "name": "Profile2",
+        "videoSourceConfiguration": {
+          "name": "VideoSourceConfiguration0_1",
+          "useCount": 1,
+          "token": "VideoSourceConfiguration0_1",
+          "sourceToken": "VideoSource0",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 800
+          },
+          "any": [],
+          "extension": null,
+          "viewMode": null,
+          "otherAttributes": {}
+        },
+        "audioSourceConfiguration": {
+          "name": "AudioSourceConfiguration0",
+          "useCount": 2,
+          "token": "AudioSourceConfiguration0",
+          "sourceToken": "AudioSource0",
+          "any": [],
+          "otherAttributes": {}
+        },
+        "videoEncoderConfiguration": {
+          "name": "VideoEncoderConfiguration0_1",
+          "useCount": 1,
+          "token": "VideoEncoderConfiguration0_1",
+          "encoding": "H_264",
+          "resolution": {
+            "width": 640,
+            "height": 400
+          },
+          "quality": 45.0,
+          "rateControl": {
+            "frameRateLimit": 10,
+            "encodingInterval": 1,
+            "bitrateLimit": 40000
+          },
+          "mpeg4": {
+            "govLength": 10,
+            "mpeg4Profile": "SP"
+          },
+          "h264": {
+            "govLength": 10,
+            "h264Profile": "MAIN"
+          },
+          "multicast": {
+            "address": {
+              "type": "I_PV_4",
+              "ipv4Address": "239.128.1.100",
+              "ipv6Address": "::1"
+            },
+            "port": 5564,
+            "ttl": 0,
+            "autoStart": false,
+            "any": [],
+            "otherAttributes": {}
+          },
+          "sessionTimeout": "PT30M",
+          "any": [],
+          "guaranteedFrameRate": null,
+          "otherAttributes": {}
+        },
+        "audioEncoderConfiguration": {
+          "name": "AudioEncoderConfiguration0",
+          "useCount": 2,
+          "token": "AudioEncoderConfiguration0",
+          "encoding": "G_711",
+          "bitrate": 64,
+          "sampleRate": 8,
+          "multicast": {
+            "address": {
+              "type": "I_PV_4",
+              "ipv4Address": "239.128.1.99",
+              "ipv6Address": "::1"
+            },
+            "port": 5562,
+            "ttl": 0,
+            "autoStart": false,
+            "any": [],
+            "otherAttributes": {}
+          },
+          "sessionTimeout": "P100YT30M",
+          "any": [],
+          "otherAttributes": {}
+        },
+        "videoAnalyticsConfiguration": null,
+        "metadataConfiguration": null,
+        "extension": null,
+        "token": "Profile2",
+        "fixed": false,
+        "otherAttributes": {},
+        "ptzconfiguration": {
+          "name": "eptzconfig2",
+          "useCount": 0,
+          "token": "ptzconfiguration_i1",
+          "nodeToken": "eptz_c0_s1",
+          "defaultAbsolutePantTiltPositionSpace": "http://www.onvif.org/ver10/tptz/PanTiltSpaces/PositionGenericSpace",
+          "defaultAbsoluteZoomPositionSpace": "http://www.onvif.org/ver10/tptz/ZoomSpaces/PositionGenericSpace",
+          "defaultRelativePanTiltTranslationSpace": "http://www.onvif.org/ver10/tptz/PanTiltSpaces/TranslationGenericSpace",
+          "defaultRelativeZoomTranslationSpace": "http://www.onvif.org/ver10/tptz/ZoomSpaces/TranslationGenericSpace",
+          "defaultContinuousPanTiltVelocitySpace": "http://www.onvif.org/ver10/tptz/PanTiltSpaces/VelocityGenericSpace",
+          "defaultContinuousZoomVelocitySpace": "http://www.onvif.org/ver10/tptz/ZoomSpaces/VelocityGenericSpace",
+          "defaultPTZSpeed": {
+            "panTilt": {
+              "x": 0.0,
+              "y": 0.0,
+              "space": "http://www.onvif.org/ver10/tptz/PanTiltSpaces/GenericSpeedSpace"
+            },
+            "zoom": {
+              "x": 0.0,
+              "space": "http://www.onvif.org/ver10/tptz/ZoomSpaces/ZoomGenericSpeedSpace"
+            }
+          },
+          "defaultPTZTimeout": "P999Y",
+          "panTiltLimits": {
+            "range": {
+              "uri": "http://www.onvif.org/ver10/tptz/PanTiltSpaces/PositionGenericSpace",
+              "xrange": {
+                "min": -1.0,
+                "max": 1.0
+              },
+              "yrange": {
+                "min": -1.0,
+                "max": 1.0
+              }
+            }
+          },
+          "zoomLimits": {
+            "range": {
+              "uri": "http://www.onvif.org/ver10/tptz/ZoomSpaces/PositionGenericSpace",
+              "xrange": {
+                "min": 0.0,
+                "max": 1.0
+              }
+            }
+          },
+          "extension": null,
+          "moveRamp": null,
+          "presetRamp": null,
+          "presetTourRamp": null,
+          "otherAttributes": {}
+        }
+      }
+    ]
+  },
+  "hasCredentials": true,
+  "streamUriResponses": [
+    {
+      "mediaUri": {
+        "uri": "rtsp://192.168.73.12/live.sdp",
+        "invalidAfterConnect": false,
+        "invalidAfterReboot": false,
+        "timeout": "P1Y",
+        "any": [],
+        "otherAttributes": {}
+      }
+    },
+    {
+      "mediaUri": {
+        "uri": "rtsp://192.168.73.12/live2.sdp",
+        "invalidAfterConnect": false,
+        "invalidAfterReboot": false,
+        "timeout": "P1Y",
+        "any": [],
+        "otherAttributes": {}
+      }
+    }
+  ],
+  "hostInfoDTO": {
+    "macAddress": null,
+    "imei": null,
+    "uuid": null
+  },
+  "credentialsDTO": {
+    "credentialType": "DIGEST",
+    "username": null,
+    "password": null
+  },
+  "clockSync": true,
+  "processed": true,
+  "whitelisted": false
+}
