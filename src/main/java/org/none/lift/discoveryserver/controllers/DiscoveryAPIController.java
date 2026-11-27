@@ -7,8 +7,8 @@ package org.none.lift.discoveryserver.controllers;
 import org.none.lift.discoveryserver.dtos.DeviceDTO;
 import org.none.lift.discoveryserver.dtos.ResponseDTO;
 import org.none.lift.discoveryserver.services.SensorAsAPIAgentService;
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.core.JacksonException;
+import tools.jackson.databind.ObjectMapper;
 import lombok.RequiredArgsConstructor;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -39,7 +39,7 @@ public class DiscoveryAPIController {
         logger.info("Device Objects: {}", deviceDTOs);
         try {
             logger.info("Receive Device Object: {}", objectMapper.writerWithDefaultPrettyPrinter().writeValueAsString(deviceDTOs));
-        } catch (JsonProcessingException e) {
+        } catch (JacksonException e) {
             throw new RuntimeException(e);
         }
         ResponseDTO responseObject = new ResponseDTO();
@@ -71,7 +71,7 @@ public class DiscoveryAPIController {
         logger.info("Device Object: {}", responseDeviceDTO);
         try {
             logger.info("JSON Pretty Print Object: {}", objectMapper.writerWithDefaultPrettyPrinter().writeValueAsString(deviceDTO));
-        } catch (JsonProcessingException e) {
+        } catch (JacksonException e) {
             throw new RuntimeException(e);
         }
 
