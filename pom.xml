@@ -9,7 +9,7 @@
   <relativePath/> <!-- lookup parent from repository -->
  </parent>
 
- <groupId>org.none.lift</groupId>
+ <groupId>lift-smart-video</groupId>
  <artifactId>discovery-server</artifactId>
  <version>0.0.1-SNAPSHOT</version>
  <name>discovery-server</name>
